@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+  <title>App</title>
+  </head>
+  <body>
+
+    <!-- SWITCH -->
+    <div class="switch-top">
+      <span>Sign Up</span>
+      <div class="switch-container">
+        <input type="checkbox" id="btn-switch">
+        <label class="lbl-switch" for="btn-switch"></label>
+      </div>
+      <span>Log In</span>
+    </div>
+
+    <!--CONTAINER PRINCIPAL -->
+    <div class="inicio-container" id="card">
+      <div class="card_front">
+        <div class="body__card_front">
+          <h1>Sign Up</h1>
+          <form>
+            <input type="text" placeholder="👤 Nombre">
+            <input type="email" placeholder="📧 Email">
+            <input type="tel" placeholder="📞 Teléfono">
+            <input type="password" placeholder="🔒 Contraseña">
+            <input type="button" value="Registrarse">
+          </form>
+        </div>
+      </div>
+      <div class="card_back">
+        <div class="body__card_back">
+          <h1>Log In</h1>
+          <form>
+            <input type="text" placeholder="👤 Usuario">
+            <input type="password" placeholder="🔒 Contraseña">
+            <input type="button" value="Iniciar sesión">
+            <div class="letra">Or</div>
+            <span>
+              <input type="button" value="  F  ">
+              <input type="button" value="  G  ">
+            </span>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
